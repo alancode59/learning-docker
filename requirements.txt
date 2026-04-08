@@ -1,0 +1,5 @@
+# requirements.txt
+# Aquí listamos las librerías que necesita la aplicación
+# En este caso, solo Flask para crear la app web
+
+flask
